@@ -113,6 +113,16 @@ could not even open the file is a tool people stop trusting.
 
 ---
 
+## See it, don't read about it
+
+This library *asks* what breaks for a person. The sibling extension
+[`tiny-a11y-extension`](https://github.com/hussain-alsaibai/tiny-a11y-extension)
+*shows* them: it simulates the six personas on the page you are looking at,
+so you can see what they see and what they cannot do. It also reads the live
+DOM, so it catches what a static parse cannot - the computed contrast against
+the background that is actually behind the text, the rendered font size, a
+background image that makes the colour underneath unknown.
+
 ## Scope, honestly
 
 This is a **static** auditor. It reads HTML, not a rendered page. That means:
